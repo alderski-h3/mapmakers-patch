@@ -1,17 +1,12 @@
 H3PATCH-SIGNED-1
-rsa-sha256=dfb0f701cd51316a81f2ef2ad4750e31657c2dd9fc0a9c34d8591a034e6f8322e409bfa910deef7d5bb31242275ec2b4dcf6505519c0a1672145322e0e8cf543ad6a292baca42718b97690d156fd5c946024e01872ef6d66d1b10994a72b6264efd3ee19be66d1feabb197e2b77d35f4cb0571fbd605b3cbfeeec9399f6d31daeab4216fd88463ff9a476a05e5875a0888b883067970084bde2204709ea15bd196cb943c506decbc3bc50f739b1e91e5b514cd4c9fed2fa9a1229c6ca3f466d117e921229099401186752ecd375b42841a7fcfd0fb20b74bf901d2aee41dafe6c515bd34fc78affe507eba7191a85a674f486af848eeebb7d18e9bfe6541451b
+rsa-sha256=879aeb69edf5d3fd78c4e1d4be04ce7cec0d96856b1e22f91a19f36d690d758603336f2264e72cd7585afb1e170648e8791ee56c5d9782d5b6c743c340fb88cdc24660c68bf392a884564897edcde2341561b694d83fe4b2288e62ecf7ccff4154cc1eab338bc24a52845dce8ec4912afd18d540a86bf41ac145c86a952c9a6ec823b2997af6d5a01484a9a601dd24ab73173c276977628fc0e46e02f815e4300bf8e4b982c7086292df24da12efffb4004b0b6bb7c1082deff061c5d1e21f8f70aa9deffc6bc334a51763764c0acbc1a952c370d9ac0328e7c2760b8026170679bf44324558227900a57ea3f52ef42dac44f3c6895e56d255c8a77339c887ce
 H3PATCH-CHANNEL-1
 channel=public
 H3PATCH-UPDATE-1
-version=1.1.0
-sequence=2026111902
+version=1.1.1
+sequence=2026122601
 bytes=1853440
-sha256=e85c82ea96857deb0e0e1f9b82bc5ea91a1301b2372f40dbf5b63b9f928f680b
-artifact=https://github.com/alderski-h3/mapmakers-patch/releases/download/v1.1.0/mapmakers_patch.dll
+sha256=eba2547928da97467b2599551750ba6c5bcd3bce77a7cd40929a4981eba5cfe7
+artifact=https://github.com/alderski-h3/mapmakers-patch/releases/download/v1.1.1/mapmakers_patch.dll
 notes:
-- Adapt objects and rivers: A new Terrain tool mode that updates scenery, compatible objects, and rivers as you change terrain.
-- Connected Fill: A new Terrain brush that paints a connected region of terrain.
-- Ellipse Brush: Draw ellipses with the Terrain tool. Hold Shift to draw a circle or Alt to draw from the center.
-- Rectangle Brush: The Area Brush has been renamed. Hold Shift to draw a square or Alt to draw from the center.
-- Regenerate Objects: A new Obstacle tool action that refreshes existing scenery in the marked area and updates compatible object appearances.
-- Connected Replace for roads and rivers: Keep drawing while the brush replaces connected roads or rivers it touches. Matching river deltas change too.
+Added compatibility with HD Mod 5.8 R50 (Patcher 4.20) for HotA 1.8.1

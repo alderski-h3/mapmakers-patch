@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.1 — 2026-12-27
+
+- Added compatibility with HD Mod 5.8 R50 (Patcher 4.20) for HotA 1.8.1
+
+[Download](https://github.com/alderski-h3/mapmakers-patch/releases/download/v1.1.1/Mapmakers-Patch-1.1.1.zip) ·
+[GitHub release](https://github.com/alderski-h3/mapmakers-patch/releases/tag/v1.1.1) ·
+[Installation and tool documentation](https://alderski-h3.github.io/mapmakers-patch/documentation.html)
+
 ## 1.1.0 — 2026-11-19
 
 - **Adapt objects and rivers:** A new Terrain tool mode that updates scenery, compatible objects, and rivers as you change terrain.

@@ -8,9 +8,9 @@ maintained separately.
 
 ## Download
 
-**1.1.0 for HotA 1.8.1** ·
-[Download](https://github.com/alderski-h3/mapmakers-patch/releases/download/v1.1.0/Mapmakers-Patch-1.1.0.zip) ·
-[Release notes](https://github.com/alderski-h3/mapmakers-patch/releases/tag/v1.1.0)
+**1.1.1 for HotA 1.8.1** ·
+[Download](https://github.com/alderski-h3/mapmakers-patch/releases/download/v1.1.1/Mapmakers-Patch-1.1.1.zip) ·
+[Release notes](https://github.com/alderski-h3/mapmakers-patch/releases/tag/v1.1.1)
 
 GitHub’s automatic source archives contain this site’s documentation, not the
 patch implementation.

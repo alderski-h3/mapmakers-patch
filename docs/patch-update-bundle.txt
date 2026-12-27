@@ -1,20 +1,15 @@
 H3PATCH-SIGNED-1
-rsa-sha256=a0953cb8d96dbeead0c01efc61e798df3cc6fcaeab4b2ddf734ef7a2e1602c053772381fbffc2827829be65d81a433d5c59b08778d72eedef075df46b2246566f4d689249215769ee6bdab2fae0e66d951ea8a01a508fe7bc933ace84fbb5b5d9f3c49a4eb95b2f725a6617c6d01722dd1beba511ada529b6f3d5a0de9232c8008eefa5c846d118a0e658f1e1deed198efe728a0f2dd24782204e50ce8d3f78327b0be2fe272d30af85de3f5353384bf60fa7fbed1d544389ae326bd8cd06161b51381b338f15f3bf46a73b8cda861619a45dadec930c8a014d2f763f62c8ddce05095b158b8aa001b5ecca7915c0a90448404c5441de19a65e44b4bbfffd7c4
+rsa-sha256=3824295a0d9c22c0072a73876e6afb47d155b0f6dcfa92ddd070913234e38cdbd6ebb9b015492faa1e6ccc802863983fdb4efd06e96f994c7cded1466fb09847f2897f752148eea4112ab5da3d78ac7d8d32003437858e0292382c5498793e2a6e82b70a23f1918f7915c1f18a1c61fb2cdea75bab1909be8329567341451f9f7cc9d701e3489fa75f5498167e090a4e6818476d14bb931b7a0b5e09845c13febf713dd519e2cee3b672454d7dd97a05e8d8d3d561907173bba5cf0e18655f5eaaf55e1aa62fc3f5e2cd86b267cbbf4e4ed90a064b88c5c0ca4089a1ef8cc58b46385c1a5291eb35bd9284b48561ff19351d9d382c00439ecd5a608af3369b4a
 H3PATCH-CHANNEL-1
 channel=public
 H3PATCH-BUNDLE-1
-version=1.1.0
-sequence=2026111902
+version=1.1.1
+sequence=2026122601
 bytes=1853440
-sha256=e85c82ea96857deb0e0e1f9b82bc5ea91a1301b2372f40dbf5b63b9f928f680b
-artifact=https://github.com/alderski-h3/mapmakers-patch/releases/download/v1.1.0/mapmakers_patch.dll
-launcher-bytes=3764736
-launcher-sha256=c3b57f8223d9738d48f735039a7b1ea879dc219783133394b85d53daf42c9ef4
-launcher-artifact=https://github.com/alderski-h3/mapmakers-patch/releases/download/v1.1.0/mapmakers_patch_launcher.exe
+sha256=eba2547928da97467b2599551750ba6c5bcd3bce77a7cd40929a4981eba5cfe7
+artifact=https://github.com/alderski-h3/mapmakers-patch/releases/download/v1.1.1/mapmakers_patch.dll
+launcher-bytes=3765760
+launcher-sha256=9047dc76de194dc14dc67499e391c08ff1518ef4b47cc9ebe8ca869e6a2cbdcd
+launcher-artifact=https://github.com/alderski-h3/mapmakers-patch/releases/download/v1.1.1/mapmakers_patch_launcher.exe
 notes:
-- Adapt objects and rivers: A new Terrain tool mode that updates scenery, compatible objects, and rivers as you change terrain.
-- Connected Fill: A new Terrain brush that paints a connected region of terrain.
-- Ellipse Brush: Draw ellipses with the Terrain tool. Hold Shift to draw a circle or Alt to draw from the center.
-- Rectangle Brush: The Area Brush has been renamed. Hold Shift to draw a square or Alt to draw from the center.
-- Regenerate Objects: A new Obstacle tool action that refreshes existing scenery in the marked area and updates compatible object appearances.
-- Connected Replace for roads and rivers: Keep drawing while the brush replaces connected roads or rivers it touches. Matching river deltas change too.
+Added compatibility with HD Mod 5.8 R50 (Patcher 4.20) for HotA 1.8.1
